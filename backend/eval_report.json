@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-12-27T05:12:55.222300+00:00",
+  "dataset_intents_total": 40,
+  "deterministic": {
+    "mode": "deterministic_mcp_e2e",
+    "total": 40,
+    "passed": 40,
+    "failed": 0,
+    "task_success_rate_pct": 100.0,
+    "constraint_violations": 0,
+    "avg_tool_calls": 7.97,
+    "latency_ms": {
+      "min": 554.43,
+      "avg": 764.22,
+      "p95": 1105.23,
+      "max": 1339.47
+    },
+    "api_cost_usd": 0.0,
+    "failures": [],
+    "per_intent_sample": [
+      {
+        "id": 1,
+        "city": "Bengaluru",
+        "diet": "veg",
+        "allergens": [
+          "peanut"
+        ],
+        "passed": true,
+        "tool_calls": 9,
+        "latency_ms": 1339.47
+      },
+      {
+        "id": 2,
+        "city": "Mumbai",
+        "diet": "jain",
+        "allergens": [],
+        "passed": true,
+        "tool_calls": 8,
+        "latency_ms": 1202.72
+      },
+      {
+        "id": 3,
+        "city": "Chennai",
+        "diet": "nonveg",
+        "allergens": [
+          "shellfish"
+        ],
+        "passed": true,
+        "tool_calls": 8,
+        "latency_ms": 1031.05
+      },
+      {
+        "id": 4,
+        "city": "Delhi",
+        "diet": "veg",
+        "allergens": [],
+        "passed": true,
+        "tool_calls": 8,
+        "latency_ms": 1075.43
+      },
+      {
+        "id": 5,
+        "city": "Pune",
+        "diet": "veg",
+        "allergens": [],
+        "passed": true,
+        "tool_calls": 8,
+        "latency_ms": 1105.23
+      }
+    ]
+  },
+  "agent": {
+    "mode": "gemini_agent_e2e",
+    "total": 40,
+    "passed": 37,
+    "failed": 3,
+    "task_success_rate_pct": 92.5,
+    "constraint_violations": 1,
+    "avg_tool_calls": 0.93,
+    "latency_ms": {
+      "min": 781.37,
+      "avg": 3617.33,
+      "p95": 8477.59,
+      "max": 15920.14
+    },
+    "token_usage": {
+      "prompt_tokens": 244927,
+      "completion_tokens": 3350,
+      "total_tokens": 248277
+    },
+    "estimated_api_cost_usd": 0.081853,
+    "failures": [
+      {
+        "id": 5,
+        "text": "order 10 paneer biryanis for the office",
+        "reasons": [
+          "Expected high-value (>₹2000) re-confirmation prompt."
+        ],
+        "reply": "we currently don't have paneer biryani available at any restaurants in pune. however, we do have delicious north indian dishes like **paneer butter masala**, **kadai paneer**, and **jeera rice** from restaurants like **masala kitchen 17** a"
+      },
+      {
+        "id": 25,
+        "text": "make it two",
+        "reasons": [
+          "Expected a clarifying question containing '?'."
+        ],
+        "reply": "i encountered an error contacting the ai model: 429 resource_exhausted. {'error': {'code': 429, 'message': 'you exceeded your current quota, please check your plan and billing details. for more information on this error, head to: https://ai"
+      },
+      {
+        "id": 39,
+        "text": "make it two",
+        "reasons": [
+          "Expected a clarifying question containing '?'."
+        ],
+        "reply": "i encountered an error contacting the ai model: 429 resource_exhausted. {'error': {'code': 429, 'message': 'you exceeded your current quota, please check your plan and billing details. for more information on this error, head to: https://ai"
+      }
+    ]
+  }
+}
